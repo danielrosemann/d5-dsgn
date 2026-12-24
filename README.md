@@ -3,7 +3,7 @@
 Daniel's design system. d + 5 letters = daniel.
 
 One 8px spacing scale, tokens first, no decoration.
-Used by infra-pilot panel, d5 and agent-office.
+Pilot: agent-office /apps. Planned for the infra-pilot panel and d5.
 
 ## What you need
 Nothing. Plain CSS, no build step, no dependencies.
@@ -18,5 +18,3 @@ Nothing. Plain CSS, no build step, no dependencies.
 - Buttons name the exact action, each info shown once
 - No KPI tiles, glow, sparkles or filler text
 - References: Atlassian spacing, Carbon tokens, Apple HIG hierarchy
-
-Pilot: agent-office /apps (live on the shelf tablet).
