@@ -1,0 +1,17 @@
+/* d5-design components - Grant rules: one dominant element,
+   buttons name the exact action, each info once, no decoration. */
+@import "./tokens.css";
+.d5-card { background:var(--d5-surface); border:1px solid var(--d5-border);
+  border-radius:var(--d5-radius-lg); padding:var(--d5-space-3);
+  color:var(--d5-text); font-family:var(--d5-font); }
+.d5-title { font-size:var(--d5-text-lg); font-weight:600; margin:0 0 var(--d5-space-2); }
+.d5-muted { color:var(--d5-muted); font-size:var(--d5-text-sm); }
+.d5-btn { background:var(--d5-accent); color:#fff; border:0; cursor:pointer;
+  border-radius:var(--d5-radius); padding:var(--d5-space-2) var(--d5-space-3);
+  font:600 var(--d5-text-md) var(--d5-font); }
+.d5-btn--ghost { background:var(--d5-surface-2); color:var(--d5-text);
+  border:1px solid var(--d5-border); }
+.d5-row { display:flex; gap:var(--d5-space-2); align-items:center; }
+.d5-badge { font-size:var(--d5-text-sm); padding:2px var(--d5-space-2);
+  border-radius:999px; background:var(--d5-surface-2); color:var(--d5-muted); }
+.d5-badge--ok { color:var(--d5-ok); } .d5-badge--warn { color:var(--d5-warn); }

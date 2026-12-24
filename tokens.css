@@ -1,0 +1,15 @@
+/* d5-design tokens v0.1 - 8px spacing scale, one scale only */
+:root {
+  --d5-space-1: 4px; --d5-space-2: 8px; --d5-space-3: 16px;
+  --d5-space-4: 24px; --d5-space-5: 32px; --d5-space-6: 48px;
+  --d5-radius: 8px; --d5-radius-lg: 12px;
+  --d5-bg: #0f1115; --d5-surface: #171a21; --d5-surface-2: #1e222c;
+  --d5-text: #e8eaed; --d5-muted: #9aa3b2; --d5-border: #2a2f3a;
+  --d5-accent: #4f8cff; --d5-ok: #3fb68b; --d5-warn: #e0a23c; --d5-danger: #e5534b;
+  --d5-font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --d5-text-sm: 13px; --d5-text-md: 15px; --d5-text-lg: 20px; --d5-text-xl: 28px;
+}
+@media (prefers-color-scheme: light) {
+  :root { --d5-bg:#f6f7f9; --d5-surface:#fff; --d5-surface-2:#eef0f4;
+    --d5-text:#14171d; --d5-muted:#5b6472; --d5-border:#dde1e8; }
+}
