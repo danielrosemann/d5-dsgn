@@ -3,7 +3,7 @@
 Daniel's design system. d + 5 letters = daniel.
 
 One 8px spacing scale, tokens first, no decoration.
-Pilot: agent-office /apps. Planned for the infra-pilot panel and d5.
+Pilot: agent-office /apps. Planned for the kranwerk panel and d5. Gradients exist only as tokens/options here, never as one fixed brand gradient, because this system serves many projects.
 
 ## What you need
 Nothing. Plain CSS, no build step, no dependencies.
