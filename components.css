@@ -11,7 +11,8 @@
   font:600 var(--d5-text-md) var(--d5-font); }
 .d5-btn--ghost { background:var(--d5-surface-2); color:var(--d5-text);
   border:1px solid var(--d5-border); }
-.d5-row { display:flex; gap:var(--d5-space-2); align-items:center; }
+.d5-btn:focus-visible { outline:3px solid var(--d5-text); outline-offset:3px; }
+.d5-row { display:flex; flex-wrap:wrap; gap:var(--d5-space-2); align-items:center; }
 .d5-badge { font-size:var(--d5-text-sm); padding:2px var(--d5-space-2);
   border-radius:999px; background:var(--d5-surface-2); color:var(--d5-muted); }
 .d5-badge--ok { color:var(--d5-ok); } .d5-badge--warn { color:var(--d5-warn); }
