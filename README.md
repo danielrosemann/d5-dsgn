@@ -18,3 +18,8 @@ Nothing. Plain CSS, no build step, no dependencies.
 - Buttons name the exact action, each info shown once
 - No KPI tiles, glow, sparkles or filler text
 - References: Atlassian spacing, Carbon tokens, Apple HIG hierarchy
+
+---
+
+Built by Daniel Rosemann near Frankfurt. Issues and PRs welcome.
+Voluntary support only, no SLAs. — Daniel
